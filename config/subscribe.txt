@@ -3,9 +3,16 @@
 # This is a list of subscription sources, with one subscription address per line
 # Supports setting UA: https://xxx.com/subscribe.m3u UA="xxx"
 
-
-
-
+https://ghproxy.net/https://guovin.github.io/iptv-api/ipv4.txt
+https://ghproxy.net/https://raw.githubusercontent.com/YueChan/Live/main/IPTV.m3u
+https://ghproxy.net/https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u
+https://ghproxy.net/https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u
+https://ghproxy.net/https://iptv-org.github.io/iptv/index.m3u
+https://ghproxy.net/https://iptv-org.github.io/iptv/countries/hk.m3u
+https://ghproxy.net/https://iptv-org.github.io/iptv/countries/jp.m3u
+https://ghproxy.net/https://iptv-org.github.io/iptv/countries/kr.m3u
+https://ghproxy.net/https://raw.githubusercontent.com/fanmingya/iptv/main/%E7%9B%B4%E6%92%AD.m3u
+https://ghproxy.net/https://raw.githubusercontent.com/ssjc/IPTV/main/iptv.m3u
 
 [WHITELIST]
 # 以下是订阅源的白名单，白名单内的订阅源获取的接口将不会参与测速，始终保留至结果最前。
