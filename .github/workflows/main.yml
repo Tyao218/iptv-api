@@ -11,6 +11,8 @@ env:
   ACTIONS_STEP_DEBUG: true
 on:
   workflow_dispatch:
+  schedule:
+    - cron: '20 21 * * *'  # 北京时间每天早上 5:20 自动运行
 
 permissions:
   contents: read
