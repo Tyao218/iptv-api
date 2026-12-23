@@ -130,6 +130,7 @@ jobs:
         with:
           name: playlist-release-assets-${{ steps.release.outputs.tag }}
           path: release-assets
+          compression-level: 9
           if-no-files-found: error
           retention-days: 1
 
@@ -234,6 +235,17 @@ jobs:
         with:
           name: playlist-release-assets-${{ needs.generate.outputs.release_tag }}
           path: release-assets
+
+          # 👇 新增：上传前清理 0 字节空文件和超过 100MB 的超大文件
+      - name: Clean invalid files before upload
+        run: |
+          echo "正在清理 0 字节空文件..."
+          find release-assets -type f -size 0 -delete
+          echo "正在检查并清理超过 100MB 的超大文件..."
+          find release-assets -type f -size +100M -delete
+          echo "清理完成，当前文件列表："
+          ls -lhR release-assets
+      # 👆 新增结束
 
       - name: Publish playlist release
         env:
