@@ -7,7 +7,8 @@ name: Generate playlist manually
 # ⚠️NOTICE: Do NOT add `on: schedule` cron triggers in forked repositories.
 # Publish generated results only through a Pages artifact, a per-run release, or an external endpoint; never commit them to Git.
 # Use Docker, the CLI, the GUI, or external object storage for frequent or scheduled runs.
-
+env:
+  ACTIONS_STEP_DEBUG: true
 on:
   workflow_dispatch:
 
